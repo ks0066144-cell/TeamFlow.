@@ -1,0 +1,51 @@
+/* Phase 13 — Tasks list, task detail, task form/delete dialogs */
+
+.tasks-page,
+.task-detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  animation: fade-up 0.35s ease both;
+}
+
+.tasks-mine-toggle { align-self: flex-end; height: 38px; white-space: nowrap; }
+.tasks-projects-note { color: var(--muted); font-size: 0.8rem; }
+
+.task-card--skeleton { pointer-events: none; }
+.task-card-assignee {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.task-card-assignee .avatar { flex-shrink: 0; }
+
+.task-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.task-hero-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+.task-overview-panel { animation: fade-up 0.42s ease both; }
+.task-description {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+.task-row-link { display: block; text-decoration: none; }
+.task-row-link:hover { color: var(--primary); }
+
+@media (max-width: 760px) {
+  .task-form-grid { grid-template-columns: minmax(0, 1fr); }
+  .tasks-mine-toggle { align-self: stretch; }
+}

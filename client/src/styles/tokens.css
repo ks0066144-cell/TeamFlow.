@@ -1,0 +1,71 @@
+:root {
+  --font-sans:
+    "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display:
+    "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --bg: #f5f7fb;
+  --bg-soft: #eef2f9;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --surface-strong: #f1f5f9;
+
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --muted: #64748b;
+  --muted-light: #94a3b8;
+
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-strong: #3730a3;
+  --primary-light: #818cf8;
+  --primary-soft: #eef2ff;
+  --primary-border: #c7d2fe;
+  --primary-ring: rgba(79, 70, 229, 0.2);
+
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --success-border: #a7f3d0;
+
+  --warning: #b45309;
+  --warning-soft: #fffbeb;
+  --warning-border: #fde68a;
+
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+
+  --info: #0369a1;
+  --info-soft: #f0f9ff;
+  --info-border: #bae6fd;
+
+  --sidebar: #0b1220;
+  --sidebar-elevated: #111c31;
+  --sidebar-border: rgba(148, 163, 184, 0.14);
+  --sidebar-text: #cbd5e1;
+  --sidebar-muted: #8190a8;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm:
+    0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.04);
+  --shadow-md:
+    0 2px 4px rgba(15, 23, 42, 0.04), 0 14px 30px rgba(15, 23, 42, 0.07);
+  --shadow-lg:
+    0 4px 8px rgba(15, 23, 42, 0.05), 0 24px 60px rgba(15, 23, 42, 0.12);
+  --shadow-primary: 0 10px 24px rgba(79, 70, 229, 0.24);
+
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 30px;
+
+  --sidebar-width: 268px;
+  --topbar-height: 72px;
+  --content-width: 1320px;
+  --transition: 160ms ease;
+}

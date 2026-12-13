@@ -1,0 +1,12 @@
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/components.css";
+@import "./styles/layout.css";
+@import "./styles/auth.css";
+@import "./styles/dashboard.css";
+@import "./styles/teams.css";
+@import "./styles/projects.css";
+@import "./styles/tasks.css";
+@import "./styles/collaboration.css";
+@import "./styles/notifications.css";
+@import "./styles/profile.css";
